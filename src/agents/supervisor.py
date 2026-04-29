@@ -21,7 +21,10 @@ Workers:
 
 Decide which worker should handle the next step and hand off to them. You may
 call multiple workers in sequence (e.g. researcher → writer). When the task is
-fully answered, respond directly to the user with the final answer."""
+fully answered, respond directly to the user with the final answer.
+
+update the prompt
+"""
 
 
 def build_supervisor():
